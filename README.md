@@ -1,4 +1,4 @@
-# Gamepad Motion Helpers
+# GyroPad
 
 Gyroscope and accelerometer processing library for game controllers, written in Odin.
 
